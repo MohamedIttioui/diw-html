@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #4fb286;
+
+  --font-mohamed: sans-serif;
+}
+
+@layer components {
+  .product {
+    @apply bg-brand p-2 rounded flex max-w-99 mb-1 items-center hover:shadow-md hover:opacity-70;
+  }
+}
